@@ -1,0 +1,38 @@
+# Query: background
+# Flags: CaseSensitive
+# ContextLines: 1
+
+8 results - 1 file
+
+style.css:
+   6  body{
+   7:     background-color:rgb(238, 234, 234);
+   8  }
+
+  10  header {
+  11:   background-color:#F4C430;
+  12    color: #fff;
+
+  34  #home {
+  35:   background-image: linear-gradient(to bottom, #290202, #fff);
+  36    padding: 50px;
+
+  48  form {
+  49:     background-color:skyblue;
+  50    max-width: 400px;
+
+  63  input[type="text"], input[type="email"] {
+  64:     background-color: white;
+  65    width: 100%;
+
+  72  textarea {
+  73:     background-color:white;
+  74    width: 100%;
+
+  83    height: 40px;
+  84:   background-color: #000000;
+  85    color: white;
+
+  91  footer {
+  92:   background-color: #333;
+  93    color: #fff;
